@@ -2,7 +2,9 @@
 
 ## How do I add a worker node to an existing cluster
 
-### 1. Edit `tf/cluster.tf` in your cluster's configuration directory. Increment the number of workers to the desired value.
+### 1. Edit your cluster configuration
+
+Edit `tf/cluster.tf` in your cluster's configuration directory. Increment the number of workers to the desired value.
 
 ### 2. Deploy:
 
